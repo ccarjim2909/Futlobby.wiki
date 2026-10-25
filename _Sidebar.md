@@ -1,7 +1,7 @@
 ### NAVEGACIÓN WIKI
 
-- [[Home]]
-- [[Metodologia-SCRUM]]
-- [[Roles-del-Equipo]]
-- [[Planificacion-de-Sprints]]
-- [[Gestion-de-Recursos-y-Tiempos]]
+- [Home](Home)
+- [Metodología SCRUM](Metodologia-SCRUM)
+- [Roles del Equipo](Roles-del-Equipo)
+- [Planificación de Sprints](Planificacion-de-Sprints)
+- [Gestión de Recursos y Tiempos](Gestion-de-Recursos-y-Tiempos)
